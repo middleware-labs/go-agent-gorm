@@ -1,8 +1,6 @@
 module github.com/middleware-labs/go-agent-gorm
 
-go 1.22
-
-toolchain go1.23.1
+go 1.25.0
 
 require (
 	github.com/middleware-labs/opentelemetry-go-extra/otelgorm v0.0.0-20230531121910-5231181829d8
@@ -18,5 +16,5 @@ require (
 	github.com/middleware-labs/opentelemetry-go-extra/otelsql v0.0.0-20230531121910-5231181829d8 // indirect
 	go.opentelemetry.io/otel/metric v1.30.0 // indirect
 	go.opentelemetry.io/otel/trace v1.30.0 // indirect
-	golang.org/x/text v0.18.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 )
